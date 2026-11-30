@@ -6,11 +6,11 @@ const config = {
   title: 'Akash Reddy | Senior Cloud & Kubernetes Engineer',
   tagline: 'Enterprise Amazon EKS, Platform Engineering, & GitOps Architecture',
   url: 'https://akash-pasam.github.io',
-  baseUrl: '/portfolio/',
+  baseUrl: '/Portfolio/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   organizationName: 'akash-pasam',
-  projectName: 'portfolio',
+  projectName: 'Portfolio',
   trailingSlash: false,
 
   presets: [
